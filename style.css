@@ -616,3 +616,7 @@ input.num { width: 100%; font-family: var(--font); font-size: 30px; text-align: 
 @keyframes polring { to { transform: scale(60); opacity: 0 } }
 @keyframes polpop { 0% { transform: scale(.2) rotate(-8deg); opacity: 0 } 15% { transform: scale(1.25) rotate(3deg); opacity: 1 } 30% { transform: scale(1) } 85% { opacity: 1 } 100% { opacity: 0 } }
 @keyframes polflash { 0% { background: #fff } 12% { background: rgba(255,255,255,.0) } 100% { background: transparent } }
+
+.langrow { display: flex; gap: 8px; justify-content: center; margin: 4px 0 12px; }
+.langrow .lang { font: 13px Titan One, sans-serif; background: #fff; color: #16162a; border: 3px solid #16162a; border-radius: 10px; padding: 7px 10px; box-shadow: 0 3px 0 #16162a; opacity: .75; }
+.langrow .lang.on { background: #ffd21a; opacity: 1; transform: translateY(2px); box-shadow: 0 1px 0 #16162a; }
